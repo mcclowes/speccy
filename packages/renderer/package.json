@@ -51,12 +51,12 @@
     "yaml": "^2.8.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@storybook/addon-a11y": "^10.6.5",
-    "@storybook/react-vite": "^10.6.5",
+    "@playwright/test": "^1.65.1",
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/react-vite": "^10.6.9",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "jsdom": "^26.1.0",
     "react": "^19.3.1",
@@ -64,6 +64,6 @@
     "storybook": "^10.5.7",
     "tsup": "^8.5.0",
     "typescript": "^5.9.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
